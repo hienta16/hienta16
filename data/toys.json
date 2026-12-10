@@ -1,34 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-08T05:09:17Z",
-  "active": [
-    {
-      "id": "gift-5",
-      "toy": "box",
-      "variant": "kraft",
-      "issue": 5,
-      "giver": {
-        "login": "hienta16",
-        "id": 210944667
-      },
-      "createdAt": "2026-11-26T13:35:57Z",
-      "expiresAt": "2026-12-10T13:35:57Z",
-      "source": "github-issue"
-    },
-    {
-      "id": "gift-9",
-      "toy": "feather",
-      "variant": "orange",
-      "issue": 9,
-      "giver": {
-        "login": "MiaTran1112",
-        "id": 145133289
-      },
-      "createdAt": "2026-12-08T05:09:08Z",
-      "expiresAt": "2026-12-10T05:09:08Z",
-      "source": "github-issue"
-    }
-  ],
+  "updatedAt": "2026-12-10T22:53:13Z",
+  "active": [],
   "totals": {
     "box": 1,
     "feather": 2,
