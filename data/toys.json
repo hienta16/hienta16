@@ -10,14 +10,6 @@
   "giftsTotal": 3,
   "ledger": [
     {
-      "issue": 5,
-      "outcome": "accepted",
-      "at": "2026-11-26T13:35:57Z",
-      "processedAt": "2026-11-26T13:36:06Z",
-      "userId": 210944667,
-      "toy": "box"
-    },
-    {
       "issue": 9,
       "outcome": "accepted",
       "at": "2026-12-08T05:09:08Z",
