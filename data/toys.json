@@ -1,13 +1,27 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-10T22:53:13Z",
-  "active": [],
+  "updatedAt": "2026-12-29T08:26:34Z",
+  "active": [
+    {
+      "id": "gift-10",
+      "toy": "yarn",
+      "variant": "pink",
+      "issue": 10,
+      "giver": {
+        "login": "hienta16",
+        "id": 210944667
+      },
+      "createdAt": "2026-12-29T08:26:17Z",
+      "expiresAt": "2027-01-05T08:26:17Z",
+      "source": "github-issue"
+    }
+  ],
   "totals": {
     "box": 1,
     "feather": 2,
-    "yarn": 0
+    "yarn": 1
   },
-  "giftsTotal": 3,
+  "giftsTotal": 4,
   "ledger": [
     {
       "issue": 9,
@@ -16,6 +30,14 @@
       "processedAt": "2026-12-08T05:09:17Z",
       "userId": 145133289,
       "toy": "feather"
+    },
+    {
+      "issue": 10,
+      "outcome": "accepted",
+      "at": "2026-12-29T08:26:17Z",
+      "processedAt": "2026-12-29T08:26:34Z",
+      "userId": 210944667,
+      "toy": "yarn"
     }
   ]
 }
